@@ -20,6 +20,8 @@ Read more about Polynom : [Here](https://en.wikipedia.org/wiki/Polynomial)
 GraphPloting ability thanks to [XChart](https://github.com/knowm/XChart) 
 , as i have applied their libary to the project .
 
+Project is also a possible solution for Ariel University Exricise , see more at [Course's profile as given](https://github.com/benmoshe/Polynoms).
+
 
 
 Checkout the Project!
